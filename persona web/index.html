@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Yakob Tariku - Professional Front-End Developer Portfolio with Telegram Integration">
+  <meta name="telegram-bot" content="@Yakobtar_bot">
+  <title>Yakob Tariku | Front-End Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="canvas-container"></div>
+<div class="toast-notification" id="toast">✨ Message sent to Telegram!</div>
+<div class="scroll-hint">✦ SCROLL TO EXPLORE ✦</div>
+
+<div class="content">
+  <div class="container">
+    <header>
+      <div class="badge">✨ FRONT-END ARCHITECT | TELEGRAM INTEGRATED</div>
+      <h1>Yakob Tariku</h1>
+      <div class="tagline">Crafting responsive, human-centered web experiences with modern front-end technologies and Telegram connectivity.</div>
+      <div class="cta-group">
+        <a href="#projects" class="btn btn-primary">📁 Explore Work</a>
+        <a href="https://github.com/yakobta" target="_blank" rel="noopener noreferrer" class="btn btn-outline">🐙 GitHub</a>
+        <a href="https://t.me/Yakobtar_bot" target="_blank" class="btn btn-telegram">📨 Message on Telegram</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-card">
+        <p class="about-text">I'm Yakob — a front-end developer dedicated to building clean, responsive websites and dynamic web applications. I focus on turning ideas into polished digital products with exceptional user experiences and performant code.</p>
+        <div class="highlight-block">💡 Current focus: Mastering React ecosystem, writing semantic HTML/CSS, and building full‑stack capable features with Node.js fundamentals. I thrive on solving interface challenges and delivering pixel-perfect implementations.</div>
+        <p class="about-text">Based in Ethiopia, I'm passionate about continuous growth and creating meaningful digital experiences. Every line of code reflects my commitment to usability, performance, and aesthetic excellence.</p>
+        <div class="telegram-widget">
+          🤖 <strong>Live Telegram Integration:</strong> Messages sent via the contact form below will be instantly forwarded to my Telegram bot <strong>@Yakobtar_bot</strong>. You can also reach out directly on Telegram!
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Expertise</h2>
+      <div class="skills-card">
+        <div class="skills-grid">
+          <span class="skill-chip">HTML5 / Semantic Markup</span>
+          <span class="skill-chip">CSS3 / Flexbox · Grid</span>
+          <span class="skill-chip">Responsive & Mobile-First</span>
+          <span class="skill-chip">JavaScript (ES6+)</span>
+          <span class="skill-chip">React (Hooks, State)</span>
+          <span class="skill-chip">Git & GitHub Workflow</span>
+          <span class="skill-chip">REST APIs / Fetch</span>
+          <span class="skill-chip">Node.js (Basic)</span>
+          <span class="skill-chip">LocalStorage & CRUD</span>
+          <span class="skill-chip">UI / UX Fundamentals</span>
+          <span class="skill-chip">Three.js / WebGL</span>
+          <span class="skill-chip">Telegram Bot API</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-title">Horizon·Flow</div>
+          <div class="tech-tag">HTML5 · CSS3 · Flex/Grid · Animations</div>
+          <p class="project-desc">Modern, fully responsive corporate landing page built for a conceptual brand. Features smooth sections, CTA optimization, and pixel-perfect design.</p>
+          <div class="project-links">
+            <a href="#">🔗 Live Demo →</a>
+            <a href="#">📁 Repository</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-title">FlowTask</div>
+          <div class="tech-tag">JavaScript · LocalStorage · CSS Variables</div>
+          <p class="project-desc">Interactive task manager with data persistence, smooth animations, intuitive filtering, and responsive design.</p>
+          <div class="project-links">
+            <a href="#">🧪 Live Demo →</a>
+            <a href="#">📂 Source</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-title">SkyCast</div>
+          <div class="tech-tag">OpenWeather API · Async JS · Dynamic UI</div>
+          <p class="project-desc">Real-time weather dashboard with live data, dynamic backgrounds, error handling, and loading states.</p>
+          <div class="project-links">
+            <a href="#">🌦️ Live Demo →</a>
+            <a href="#">📘 GitHub</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-title">Portfolio 3D</div>
+          <div class="tech-tag">Three.js · WebGL · Telegram API</div>
+          <p class="project-desc">Immersive portfolio with 3D background, glassmorphic UI, and integrated Telegram bot for instant messaging.</p>
+          <div class="project-links">
+            <a href="#">✨ Experience →</a>
+            <a href="#">📁 Code</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Let's Connect</h2>
+      <div class="contact-card">
+        <p style="font-size: 1.1rem; max-width: 600px; margin: 0 auto;">I'm actively seeking developer opportunities. Fill out the form below, and I'll receive your message instantly on Telegram!</p>
+
+        <form id="telegram-contact-form" class="contact-form">
+          <div class="form-group">
+            <label>👤 Your Name</label>
+            <input type="text" id="user-name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label>📧 Email Address</label>
+            <input type="email" id="user-email" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label>💬 Message</label>
+            <textarea id="user-message" placeholder="I'd love to discuss a project with you..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="send-telegram-btn" style="width: 100%; justify-content: center;">
+            📨 Send Message via Telegram
+          </button>
+        </form>
+        <div id="form-status" style="margin-top: 1rem; font-size: 0.9rem; text-align: center;"></div>
+
+        <div class="contact-details">
+          <span class="contact-item">📧 tarikuyakob02@gmail.com</span>
+          <span class="contact-item">🐙 github.com/yakobta</span>
+          <span class="contact-item">🤖 t.me/Yakobtar_bot</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Yakob Tariku — crafted with semantic HTML, modern CSS, and Telegram bot integration.</p>
+      <p style="margin-top: 0.6rem; font-size: 0.8rem;">📍 Based in Ethiopia · open for remote opportunities worldwide</p>
+      <p style="margin-top: 0.6rem; font-size: 0.7rem;">🤖 Powered by Telegram Bot API | @Yakobtar_bot</p>
+    </footer>
+  </div>
+</div>
+
+<script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.128.0/build/three.module.js"
+    }
+  }
+</script>
+
+<!-- Main application scripts -->
+<script src="main.js"></script>
+<script type="module" src="threejs-scene.js"></script>
+<script src="telegram-integration.js"></script>
+</body>
+</html>
